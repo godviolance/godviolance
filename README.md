@@ -1,8 +1,7 @@
 <img width="100%" src="./assets/lycoris.png" alt="godviolance · Lycoris">
 
 <picture>
-  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile.svg">
-  <source media="(max-width: 640px)" srcset="./assets/stack-mobile-light.svg">
+  <source media="(max-width: 640px)" srcset="./assets/stack-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg">
   <img width="100%" src="./assets/stack-light.svg" alt="Stack — Java, Kotlin, Spring, gRPC, PostgreSQL, Kafka, RabbitMQ, Elasticsearch, Docker, Kubernetes, Linux, Bash, Git, IntelliJ IDEA, Logstash, Kibana">
 </picture>

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="136" height="22" viewBox="0 0 136 22">
   <title>Lycoris for Obsidian</title>
-  <style>svg { color: #525960 } @media (prefers-color-scheme: dark) { svg { color: #c1c6ce } }</style>
+  <style>svg { color: #818a94 } @media (prefers-color-scheme: dark) { svg { color: #c1c6ce } }</style>
   <text x="118" y="16" text-anchor="end" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="currentColor">Lycoris for Obsidian</text>
   <path d="M124 15l8-8m-7 0h7v7" fill="none" stroke="currentColor" stroke-width="1.35"/>
 </svg>

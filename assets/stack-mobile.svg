@@ -1,5 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="400" height="452" viewBox="0 0 400 452">
 <title>Stack</title>
+<style>
+  @media (prefers-color-scheme: light) {
+    path { fill: #24292f }
+    text { fill: #424b56 }
+    line { stroke: #d0d7de }
+    rect { fill: #ffffff }
+  }
+</style>
+<rect width="400" height="452" fill="#0d1117"/>
 <!-- Icons from Devicon v2.17.0, https://github.com/devicons/devicon
 The MIT License (MIT)
 
