@@ -1,24 +1,19 @@
-<div style="display: flex; align-items: center;">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="50" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="50" alt="Spring" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="50" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="50" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" height="50" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" height="50" alt="Kafka" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" height="50" alt="RabbitMQ" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-original.svg" height="50" alt="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kotlin/kotlin-original.svg" height="50" alt="Kotlin" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="50" alt="gRPC" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" height="50" alt="Elasticsearch" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/logstash/logstash-original.svg" height="50" alt="Logstash" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kibana/kibana-original.svg" height="50" alt="Kibana" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/intellij/intellij-original.svg" height="50" alt="IntelliJ" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="50" alt="Bash" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="50" alt="Linux" />
-  
-</div>
+<img width="100%" src="./assets/lycoris.png" alt="godviolance · Lycoris">
 
-## Total activity since November 2023: ![ale](https://wakatime.com/badge/user/018becde-386e-43c8-8985-945d7c47aecf.svg)
+<picture>
+  <source media="(max-width: 640px) and (prefers-color-scheme: dark)" srcset="./assets/stack-mobile.svg">
+  <source media="(max-width: 640px)" srcset="./assets/stack-mobile-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack.svg">
+  <img width="100%" src="./assets/stack-light.svg" alt="Stack — Java, Kotlin, Spring, gRPC, PostgreSQL, Kafka, RabbitMQ, Elasticsearch, Docker, Kubernetes, Linux, Bash, Git, IntelliJ IDEA, Logstash, Kibana">
+</picture>
 
-| ![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=godviolance&show_icons=true&theme=github_dark_dimmed) | [![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=godviolance&theme=github_dark_dimmed)](https://git.io/streak-stats) |
-|:---:|:---:|
+<a href="https://community.obsidian.md/themes/lycoris"><img align="right" src="./assets/lycoris-link.svg" width="136" height="22" alt="Lycoris for Obsidian ↗"></a>
+
+<details>
+  <summary>Activity &nbsp; <img align="absmiddle" src="https://wakatime.com/badge/user/018becde-386e-43c8-8985-945d7c47aecf.svg?color=30363d" alt="WakaTime"> &nbsp;· since Nov 2023</summary>
+
+  <p>
+    <a href="https://github.com/godviolance?tab=overview"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=godviolance&amp;show_icons=true&amp;theme=github_dark_dimmed&amp;hide_border=true&amp;title_color=e3e5e7&amp;icon_color=b0b6bf&amp;ring_color=e3e5e7&amp;bg_color=0d1117" alt="GitHub stats"></a>
+    <a href="https://git.io/streak-stats"><img width="49%" src="https://github-readme-streak-stats.herokuapp.com/?user=godviolance&amp;theme=github_dark_dimmed&amp;hide_border=true&amp;background=0d1117&amp;ring=e3e5e7&amp;fire=e3e5e7&amp;currStreakLabel=e3e5e7" alt="GitHub streak"></a>
+  </p>
+</details>
